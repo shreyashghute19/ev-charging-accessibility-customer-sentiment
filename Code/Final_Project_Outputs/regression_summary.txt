@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       average_compound   R-squared:                       0.010
+Model:                            OLS   Adj. R-squared:                  0.009
+Method:                 Least Squares   F-statistic:                     10.53
+Date:                Thu, 19 Nov 2026   Prob (F-statistic):           6.94e-07
+Time:                        18:34:50   Log-Likelihood:                -1120.4
+No. Observations:                3056   AIC:                             2249.
+Df Residuals:                    3052   BIC:                             2273.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const                 0.3988      0.077      5.149      0.000       0.247       0.551
+distance_per_100m     0.0325      0.010      3.263      0.001       0.013       0.052
+log_reviews           0.1018      0.043      2.370      0.018       0.018       0.186
+multiple_chargers    -0.0800      0.022     -3.596      0.000      -0.124      -0.036
+==============================================================================
+Omnibus:                      474.324   Durbin-Watson:                   0.020
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              718.934
+Skew:                          -1.128   Prob(JB):                    7.68e-157
+Kurtosis:                       3.744   Cond. No.                         35.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
